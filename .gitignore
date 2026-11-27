@@ -10,3 +10,6 @@ db.sqlite3
 
 # Archivos de configuración local
 .env
+
+# Archivos estáticos recolectados en producción
+staticfiles/
